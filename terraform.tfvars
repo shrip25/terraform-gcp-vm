@@ -1,0 +1,5 @@
+project_id   = "YOUR_GCP_PROJECT_ID"
+region       = "asia-south1"
+zone         = "asia-south1-a"
+vm_name      = "my-github-terraform-vm"
+machine_type = "e2-medium"
